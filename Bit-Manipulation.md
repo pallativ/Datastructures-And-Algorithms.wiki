@@ -9,7 +9,9 @@
 
 * **0 XOR 0 = 0**
 ### Use cases:
-1. Complement the given number. for example complement of 5 is 2, reason : 5 - 101, Binary complement for 5 : 010. 
+1. **COMPLEMENT THE GIVEN NUMBER** -  for example complement of 5 is 2, reason : 5 - 101, Binary complement for 5 : 010. 
+
+
 ## Left Shift
 ### Increments the number... 
 for example a = 1, on left shift least significant bits are replaced with 0's
