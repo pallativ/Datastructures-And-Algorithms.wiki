@@ -1,5 +1,11 @@
 Welcome to the Datastructures-And-Algorithms wiki!
 
 ## Books
-*  [Algorithm Design](http://www.cs.sjtu.edu.cn/~jiangli/teaching/CS222/files/materials/Algorithm%20Design.pdf)
-*  [Design & Analyses of Alogrithms](https://www.youtube.com/channel/UCliJsnOQEU9ZkWEE7Vtryng/videos)
+* [Algorithm Design](http://www.cs.sjtu.edu.cn/~jiangli/teaching/CS222/files/materials/Algorithm%20Design.pdf)
+
+## Youtube Videos
+* [Design & Analyses of Alogrithms By NPTEL](https://www.youtube.com/channel/UCliJsnOQEU9ZkWEE7Vtryng/videos)
+
+## MIT Courses 
+* [Introduction to Algorithms](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/)
+* [Computer science courses](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/)
