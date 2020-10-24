@@ -9,3 +9,4 @@ Welcome to the Datastructures-And-Algorithms wiki!
 ## MIT Courses 
 * [Introduction to Algorithms](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/)
 * [Computer science courses](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/)
+* [.NET Collections Book - Algo](https://www.itu.dk/research/c5/latest/ITU-TR-2006-76.pdf)
